@@ -10,7 +10,6 @@ public abstract class Product {
 
     public Product(String id, String name, double price,
                    String description, int stockQuantity) {
-
         this.id = id;
         this.name = name;
         this.price = price;
@@ -49,7 +48,6 @@ public abstract class Product {
     }
 
     public void displayInfo() {
-
         System.out.println("ID: " + id);
         System.out.println("Name: " + name);
         System.out.println("Price: ₹" + price);
